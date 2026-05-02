@@ -1,0 +1,101 @@
+---
+import { t, type Lang } from '../i18n';
+
+interface Props {
+  lang?: Lang;
+}
+
+const { lang = 'es' } = Astro.props;
+const i = t(lang);
+const bts = i.behindTheScenes;
+---
+
+<!-- BEHIND THE SCENES: Intimate editorial — the artist at her mirror -->
+<section class="relative bg-dark overflow-hidden">
+
+  <!-- Part 1: Full-bleed cinematic image with emotional quote -->
+  <div class="relative min-h-[80vh] md:min-h-[90vh] flex items-end">
+    <!-- Main image: the mirror reflection -->
+    <img
+      src="/yo/paola-1.jpeg"
+      alt="La artista frente al espejo"
+      class="absolute inset-0 w-full h-full object-cover object-top"
+      loading="lazy"
+    />
+    <!-- Cinematic dark overlays -->
+    <div class="absolute inset-0 bg-gradient-to-t from-dark via-dark/40 to-transparent"></div>
+    <div class="absolute inset-0 bg-gradient-to-r from-dark/60 via-transparent to-dark/30"></div>
+
+    <!-- Text overlay — bottom left, editorial placement -->
+    <div class="relative z-10 max-w-3xl px-6 md:px-16 pb-16 md:pb-24 reveal">
+      <p class="text-gold text-[10px] uppercase tracking-[0.5em] mb-5 font-semibold opacity-80">
+        {bts.sectionTag}
+      </p>
+      <h2 class="font-heading text-4xl md:text-6xl lg:text-7xl font-bold text-cream text-editorial mb-8 leading-[0.95]">
+        {bts.title}
+      </h2>
+      <p class="text-cream/50 font-light text-base md:text-lg leading-relaxed max-w-xl italic">
+        &ldquo;{bts.quote}&rdquo;
+      </p>
+    </div>
+  </div>
+
+  <!-- Part 2: Two intimate photos side by side with emotional text -->
+  <div class="grid grid-cols-1 md:grid-cols-12 gap-0">
+
+    <!-- Left photo panel -->
+    <div class="md:col-span-5 relative aspect-[3/4] md:aspect-auto md:min-h-[600px] group">
+      <img
+        src="/yo/paola-2.jpeg"
+        alt="Concentración y pasión"
+        class="absolute inset-0 w-full h-full object-cover object-top"
+        loading="lazy"
+      />
+      <div class="absolute inset-0 bg-dark/20 group-hover:bg-dark/10 transition-colors duration-1000"></div>
+    </div>
+
+    <!-- Center text column — the emotional heart -->
+    <div class="md:col-span-2 relative flex items-center justify-center py-16 md:py-0 px-6 bg-dark">
+      <div class="text-center reveal">
+        <!-- Decorative line -->
+        <div class="w-px h-12 bg-gold/30 mx-auto mb-8"></div>
+
+        <p class="font-heading text-xl md:text-2xl text-cream text-editorial leading-snug mb-6">
+          {bts.line1}
+        </p>
+
+        <!-- Gold accent dot -->
+        <div class="w-1.5 h-1.5 bg-gold/60 rounded-full mx-auto mb-6"></div>
+
+        <p class="text-cream/30 text-xs leading-relaxed font-light max-w-[180px] mx-auto">
+          {bts.line2}
+        </p>
+
+        <!-- Decorative line -->
+        <div class="w-px h-12 bg-gold/30 mx-auto mt-8"></div>
+      </div>
+    </div>
+
+    <!-- Right photo panel -->
+    <div class="md:col-span-5 relative aspect-[3/4] md:aspect-auto md:min-h-[600px] group">
+      <img
+        src="/yo/paola-3.jpeg"
+        alt="Cada detalle importa"
+        class="absolute inset-0 w-full h-full object-cover object-top"
+        loading="lazy"
+      />
+      <div class="absolute inset-0 bg-dark/20 group-hover:bg-dark/10 transition-colors duration-1000"></div>
+    </div>
+  </div>
+
+  <!-- Part 3: Signature strip -->
+  <div class="relative py-10 md:py-14 bg-dark border-t border-cream/[0.04]">
+    <div class="text-center reveal">
+      <p class="text-gold/40 text-[10px] uppercase tracking-[0.5em] mb-2">{bts.line3}</p>
+      <p class="font-heading text-2xl md:text-3xl text-cream/80 text-editorial gold-shimmer tracking-wide">
+        Paola
+      </p>
+    </div>
+  </div>
+
+</section>

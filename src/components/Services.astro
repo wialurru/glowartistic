@@ -1,0 +1,92 @@
+---
+import { t, type Lang } from '../i18n';
+
+interface Props {
+  lang?: Lang;
+}
+
+const { lang = 'es' } = Astro.props;
+const i = t(lang);
+
+// Map services to background images for editorial look
+const serviceImages = [
+  '/nupcial/00008-3677341081.png',   // Nupcial
+  '/nupcial/00009-676801557.png',     // Bautizos
+  '/15-anos/00012-2090732468.png',    // XV años
+  '/15-anos/c89098f5-7d91-461b-88aa-c9447cc48fdd.png', // 18 años
+  '/cejas/00003-3593308040.png',      // Eventos
+  '/cejas/00001-1606958211.png',      // Cejas
+  '/cejas/00002-425347646.png',       // Microblading
+  '/cejas/00004-2334105315.png',      // Pestañas
+  '/cejas/00007-1719951145.png',      // Fotos
+];
+---
+
+<!-- SERVICES: Editorial grid panels -->
+<section id="services" class="relative bg-dark">
+  <!-- Header -->
+  <div class="py-16 md:py-20 text-center px-6 reveal">
+    <p class="text-gold text-[10px] uppercase tracking-[0.4em] mb-4 font-semibold">{i.services.sectionTag}</p>
+    <h2 class="font-heading text-4xl md:text-6xl font-bold text-cream text-editorial mb-4">
+      {i.services.title}
+    </h2>
+    <p class="text-cream/40 max-w-lg mx-auto font-light text-sm md:text-base">
+      {i.services.subtitle}
+    </p>
+  </div>
+
+  <!-- Services editorial grid — 2 rows -->
+  <!-- Row 1: Featured large panels -->
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-1 stagger-children">
+    {i.services.items.slice(0, 3).map((service, idx) => (
+      <div class="bento-panel relative aspect-[4/5] md:aspect-[3/4] group cursor-pointer">
+        <img
+          src={serviceImages[idx]}
+          alt={service.name}
+          class="absolute inset-0 w-full h-full object-cover warm-tint"
+          loading="lazy"
+        />
+        <div class="luxe-overlay-full absolute inset-0"></div>
+        <div class="absolute inset-0 flex flex-col justify-between p-8 md:p-10">
+          <div>
+            <span class="text-5xl">{service.icon}</span>
+          </div>
+          <div>
+            <h3 class="font-heading text-2xl md:text-3xl font-bold text-cream text-editorial mb-3 group-hover:text-gold transition-colors duration-500">
+              {service.name}
+            </h3>
+            <p class="text-cream/50 text-sm leading-relaxed mb-5 max-w-xs font-light">
+              {service.description}
+            </p>
+            <a href="#booking" class="btn-luxe text-[10px] py-2.5 px-6 inline-block">
+              {i.services.cta}
+            </a>
+          </div>
+        </div>
+      </div>
+    ))}
+  </div>
+
+  <!-- Row 2: Smaller panels grid -->
+  <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-1 mt-1 stagger-children">
+    {i.services.items.slice(3).map((service, idx) => (
+      <div class="bento-panel relative aspect-square group cursor-pointer">
+        <img
+          src={serviceImages[idx + 3]}
+          alt={service.name}
+          class="absolute inset-0 w-full h-full object-cover warm-tint"
+          loading="lazy"
+        />
+        <div class="absolute inset-0 bg-dark/60 group-hover:bg-dark/40 transition-colors duration-500"></div>
+        <div class="absolute inset-0 flex flex-col items-center justify-center text-center p-4">
+          <span class="text-3xl mb-3">{service.icon}</span>
+          <h3 class="font-heading text-sm md:text-base font-bold text-cream text-editorial group-hover:text-gold transition-colors duration-300 leading-tight">
+            {service.name}
+          </h3>
+        </div>
+        <!-- Bottom gold accent on hover -->
+        <div class="absolute bottom-0 left-0 w-0 h-1 bg-gold group-hover:w-full transition-all duration-700"></div>
+      </div>
+    ))}
+  </div>
+</section>

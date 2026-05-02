@@ -1,0 +1,242 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #C9A84C;
+  --color-gold-light: #E8D48B;
+  --color-gold-dark: #A07D2E;
+  --color-cream: #FFF8E7;
+  --color-cream-dark: #F5ECD4;
+  --color-warm: #D4A373;
+  --color-rose: #C1908B;
+  --color-dark: #111111;
+  --color-dark-light: #1E1E1E;
+  --color-dark-lighter: #2A2A2A;
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-dark);
+  color: var(--color-cream);
+}
+
+/* ─── Reveal animations ─── */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+.reveal-left {
+  opacity: 0;
+  transform: translateX(-60px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal-left.visible { opacity: 1; transform: translateX(0); }
+
+.reveal-right {
+  opacity: 0;
+  transform: translateX(60px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal-right.visible { opacity: 1; transform: translateX(0); }
+
+.reveal-scale {
+  opacity: 0;
+  transform: scale(0.9);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal-scale.visible { opacity: 1; transform: scale(1); }
+
+/* Staggered children */
+.stagger-children > * {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.stagger-children.visible > *:nth-child(1) { transition-delay: 0.1s; }
+.stagger-children.visible > *:nth-child(2) { transition-delay: 0.2s; }
+.stagger-children.visible > *:nth-child(3) { transition-delay: 0.3s; }
+.stagger-children.visible > *:nth-child(4) { transition-delay: 0.4s; }
+.stagger-children.visible > *:nth-child(5) { transition-delay: 0.5s; }
+.stagger-children.visible > *:nth-child(6) { transition-delay: 0.6s; }
+.stagger-children.visible > *:nth-child(7) { transition-delay: 0.7s; }
+.stagger-children.visible > *:nth-child(8) { transition-delay: 0.8s; }
+.stagger-children.visible > * { opacity: 1; transform: translateY(0); }
+
+.parallax { will-change: transform; }
+
+/* ─── Gold shimmer text ─── */
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+.gold-shimmer {
+  background: linear-gradient(90deg, var(--color-gold-dark) 0%, var(--color-gold-light) 25%, var(--color-gold) 50%, var(--color-gold-light) 75%, var(--color-gold-dark) 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 4s linear infinite;
+}
+
+/* ─── Sparkle particles canvas ─── */
+@keyframes sparkle-float {
+  0%, 100% { opacity: 0; transform: translateY(0) scale(0); }
+  10% { opacity: 1; transform: translateY(-10px) scale(1); }
+  90% { opacity: 1; transform: translateY(-80px) scale(0.8); }
+  100% { opacity: 0; transform: translateY(-100px) scale(0); }
+}
+.sparkle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: radial-gradient(circle, var(--color-gold-light), transparent);
+  border-radius: 50%;
+  pointer-events: none;
+  animation: sparkle-float 3s ease-in-out infinite;
+}
+
+/* ─── Luxe gradient overlays ─── */
+.luxe-overlay {
+  background: linear-gradient(135deg, rgba(17,17,17,0.9) 0%, rgba(17,17,17,0.4) 40%, rgba(17,17,17,0.1) 70%, transparent 100%);
+}
+.luxe-overlay-bottom {
+  background: linear-gradient(0deg, rgba(17,17,17,0.95) 0%, rgba(17,17,17,0.5) 40%, transparent 100%);
+}
+.luxe-overlay-full {
+  background: linear-gradient(180deg, rgba(17,17,17,0.3) 0%, rgba(17,17,17,0.1) 50%, rgba(17,17,17,0.8) 100%);
+}
+
+/* ─── Editorial CTA buttons ─── */
+.btn-luxe {
+  display: inline-block;
+  padding: 14px 36px;
+  border: 1.5px solid var(--color-cream);
+  color: var(--color-cream);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+  overflow: hidden;
+}
+.btn-luxe::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--color-gold);
+  transform: translateY(100%);
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: -1;
+}
+.btn-luxe:hover {
+  color: var(--color-dark);
+  border-color: var(--color-gold);
+}
+.btn-luxe:hover::before {
+  transform: translateY(0);
+}
+
+.btn-luxe-filled {
+  display: inline-block;
+  padding: 14px 36px;
+  background: var(--color-gold);
+  color: var(--color-dark);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.btn-luxe-filled:hover {
+  background: var(--color-gold-light);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 40px rgba(201, 168, 76, 0.3);
+}
+
+/* ─── Decorative elements ─── */
+.gold-line {
+  width: 60px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--color-gold), var(--color-gold-light));
+}
+
+.section-divider {
+  background: linear-gradient(90deg, transparent, var(--color-gold-dark), transparent);
+  height: 1px;
+}
+
+/* ─── Bento panel hover ─── */
+.bento-panel {
+  overflow: hidden;
+  position: relative;
+}
+.bento-panel img {
+  transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.bento-panel:hover img {
+  transform: scale(1.05);
+}
+
+/* ─── Editorial text shadow ─── */
+.text-editorial {
+  text-shadow: 0 2px 20px rgba(0,0,0,0.5), 0 4px 40px rgba(0,0,0,0.3);
+}
+
+/* ─── Lightbox ─── */
+.lightbox-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgba(0, 0, 0, 0.95);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+.lightbox-overlay.active {
+  opacity: 1;
+  pointer-events: all;
+}
+
+/* ─── Scrollbar ─── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--color-dark); }
+::-webkit-scrollbar-thumb { background: var(--color-gold-dark); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--color-gold); }
+
+/* ─── Warm image tint ─── */
+.warm-tint {
+  filter: contrast(1.05) saturate(1.1);
+}
+
+/* ─── Sparkle background texture ─── */
+@keyframes sparkle-bg {
+  0% { opacity: 0.3; }
+  50% { opacity: 0.6; }
+  100% { opacity: 0.3; }
+}
+.sparkle-bg {
+  background-image: radial-gradient(1px 1px at 20px 30px, var(--color-gold-light), transparent),
+                    radial-gradient(1px 1px at 40px 70px, var(--color-gold), transparent),
+                    radial-gradient(1px 1px at 90px 40px, var(--color-gold-light), transparent),
+                    radial-gradient(1px 1px at 130px 80px, var(--color-gold), transparent),
+                    radial-gradient(1px 1px at 160px 30px, var(--color-gold-light), transparent);
+  background-size: 200px 100px;
+  animation: sparkle-bg 4s ease-in-out infinite;
+}

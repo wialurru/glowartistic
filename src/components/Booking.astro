@@ -1,0 +1,50 @@
+---
+import { t, type Lang } from '../i18n';
+
+interface Props {
+  lang?: Lang;
+}
+
+const { lang = 'es' } = Astro.props;
+const i = t(lang);
+---
+
+<!-- BOOKING: Full-bleed CTA with editorial image -->
+<section id="booking" class="relative bg-dark">
+  <!-- Image background -->
+  <div class="relative min-h-[60vh] md:min-h-[70vh] flex items-center justify-center overflow-hidden">
+    <img src="/nupcial/00008-3677341081.png" alt="Booking" class="absolute inset-0 w-full h-full object-cover warm-tint scale-105" />
+    <div class="absolute inset-0 bg-dark/70"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-dark via-transparent to-dark/50"></div>
+
+    <div class="relative text-center px-6 py-20 max-w-3xl mx-auto reveal">
+      <p class="text-gold text-[10px] uppercase tracking-[0.4em] mb-6 font-semibold">{i.booking.sectionTag}</p>
+      <h2 class="font-heading text-4xl md:text-6xl lg:text-7xl font-bold text-cream text-editorial mb-6">
+        {i.booking.title}
+      </h2>
+      <p class="text-cream/50 font-light text-sm md:text-base max-w-xl mx-auto mb-10">
+        {i.booking.subtitle}
+      </p>
+
+      <!-- Cal.com embed placeholder -->
+      <div class="bg-dark/60 backdrop-blur-sm border border-cream/[0.06] p-8 md:p-12 text-center min-h-[300px] flex flex-col items-center justify-center">
+        <div class="w-14 h-14 mx-auto mb-6 border border-gold/30 rounded-full flex items-center justify-center">
+          <svg class="w-6 h-6 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+          </svg>
+        </div>
+        <p class="text-cream/30 font-heading text-lg mb-2">Cal.com Widget</p>
+        <p class="text-cream/20 text-sm max-w-md">
+          Aquí se integrará el calendario de reservas de Cal.com.
+        </p>
+        <div class="mt-6 p-4 border border-dashed border-cream/[0.06] text-left text-xs text-cream/20 max-w-md">
+          <p class="mb-2 text-cream/40 font-medium">Para integrar Cal.com:</p>
+          <code class="block bg-dark/50 p-3 text-cream/30">
+            &lt;cal-inline calLink="tu-usuario/servicio"&gt;&lt;/cal-inline&gt;<br/>
+            &lt;script src="https://app.cal.com/embed/embed.js"&gt;&lt;/script&gt;
+          </code>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

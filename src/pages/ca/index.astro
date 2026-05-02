@@ -1,0 +1,30 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Hero from '../../components/Hero.astro';
+import About from '../../components/About.astro';
+import BehindTheScenes from '../../components/BehindTheScenes.astro';
+import Services from '../../components/Services.astro';
+import Gallery from '../../components/Gallery.astro';
+import Reviews from '../../components/Reviews.astro';
+import Booking from '../../components/Booking.astro';
+import Social from '../../components/Social.astro';
+import Contact from '../../components/Contact.astro';
+
+const lang = 'ca';
+---
+
+<Layout
+  lang={lang}
+  title="GLOW ARTISTRY — Maquillatge Artístic Professional a Olot"
+  description="Maquillatge artístic professional a domicili a Olot i La Garrotxa. Casaments, batejos, quinze anys, microblading i més."
+>
+  <Hero lang={lang} />
+  <About lang={lang} />
+  <BehindTheScenes lang={lang} />
+  <Services lang={lang} />
+  <Gallery lang={lang} />
+  <Reviews lang={lang} />
+  <Booking lang={lang} />
+  <Social lang={lang} />
+  <Contact lang={lang} />
+</Layout>

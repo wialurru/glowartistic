@@ -1,0 +1,134 @@
+---
+import { t, type Lang } from '../i18n';
+
+interface Props {
+  lang?: Lang;
+}
+
+const { lang = 'es' } = Astro.props;
+const i = t(lang);
+---
+
+<!-- HERO: Editorial bento grid -->
+<section id="hero" class="relative pt-20">
+  <!-- Main bento grid -->
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-1">
+
+    <!-- Panel 1: Large hero — main CTA -->
+    <div class="bento-panel relative md:col-span-1 lg:col-span-2 aspect-[4/3] md:aspect-[16/9] lg:aspect-auto lg:min-h-[85vh]">
+      <img
+        src="/nupcial/00009-676801557.png"
+        alt="Maquillaje nupcial"
+        class="absolute inset-0 w-full h-full object-cover warm-tint"
+        loading="eager"
+      />
+      <!-- Sparkle overlay -->
+      <div class="absolute inset-0 sparkle-bg opacity-20"></div>
+      <div class="luxe-overlay absolute inset-0"></div>
+      <div class="absolute inset-0 flex flex-col justify-end p-8 md:p-12 lg:p-16">
+        <div class="max-w-lg reveal">
+          <p class="text-gold text-xs uppercase tracking-[0.4em] mb-4 font-semibold">{i.hero.subtitle}</p>
+          <h1 class="font-heading text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold text-cream text-editorial leading-[0.9] mb-6">
+            <span class="gold-shimmer">GLOW</span><br/>
+            <span class="text-cream">ARTISTRY</span>
+          </h1>
+          <p class="text-cream/70 text-base md:text-lg max-w-sm mb-8 font-light leading-relaxed">
+            {i.hero.description}
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a href="#booking" class="btn-luxe-filled">{i.hero.cta}</a>
+            <a href="#gallery" class="btn-luxe">{i.hero.ctaSecondary}</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right column: stacked panels -->
+    <div class="grid grid-rows-2 gap-1 min-h-[50vh] lg:min-h-[85vh]">
+      <!-- Panel 2: Close-up cejas -->
+      <div class="bento-panel relative overflow-hidden">
+        <img
+          src="/cejas/00005-296983325.png"
+          alt="Diseño de cejas"
+          class="absolute inset-0 w-full h-full object-cover object-center warm-tint"
+          loading="eager"
+        />
+        <div class="luxe-overlay-bottom absolute inset-0"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 md:p-8 reveal">
+          <h3 class="font-heading text-xl md:text-2xl font-bold text-cream text-editorial mb-2">
+            {lang === 'es' ? 'Diseño de Cejas' : 'Disseny de Celles'}
+          </h3>
+          <a href="#services" class="btn-luxe text-xs py-2 px-5 mt-2 inline-block">
+            {lang === 'es' ? 'Descubrir' : 'Descobrir'}
+          </a>
+        </div>
+      </div>
+
+      <!-- Panel 3: XV años -->
+      <div class="bento-panel relative overflow-hidden">
+        <img
+          src="/15-anos/c89098f5-7d91-461b-88aa-c9447cc48fdd.png"
+          alt="Maquillaje XV años"
+          class="absolute inset-0 w-full h-full object-cover object-top warm-tint"
+          loading="eager"
+        />
+        <div class="luxe-overlay-bottom absolute inset-0"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 md:p-8 reveal">
+          <h3 class="font-heading text-xl md:text-2xl font-bold text-cream text-editorial mb-2">
+            {lang === 'es' ? 'Celebraciones' : 'Celebracions'}
+          </h3>
+          <a href="#services" class="btn-luxe text-xs py-2 px-5 mt-2 inline-block">
+            {lang === 'es' ? 'Ver más' : 'Veure més'}
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Secondary banner strip -->
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-1 mt-1">
+    <!-- Close-up beauty -->
+    <div class="bento-panel relative aspect-[3/1] md:aspect-[3/1]">
+      <img
+        src="/cejas/00000-159372684.png"
+        alt="Microblading profesional"
+        class="absolute inset-0 w-full h-full object-cover warm-tint"
+        loading="lazy"
+      />
+      <div class="luxe-overlay absolute inset-0"></div>
+      <div class="absolute inset-0 flex items-center p-8 md:p-12 reveal">
+        <div>
+          <p class="text-gold text-[10px] uppercase tracking-[0.3em] mb-2">Microblading</p>
+          <h3 class="font-heading text-2xl md:text-3xl font-bold text-cream text-editorial">
+            {lang === 'es' ? 'Cejas Perfectas' : 'Celles Perfectes'}
+          </h3>
+          <a href="#services" class="btn-luxe text-xs py-2 px-5 mt-4 inline-block">
+            {lang === 'es' ? 'Saber más' : 'Saber-ne més'}
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Nupcial strip -->
+    <div class="bento-panel relative aspect-[3/1] md:aspect-[3/1]">
+      <img
+        src="/nupcial/00000-2486766725.png"
+        alt="Maquillaje nupcial"
+        class="absolute inset-0 w-full h-full object-cover object-center warm-tint"
+        loading="lazy"
+      />
+      <div class="absolute inset-0 bg-gradient-to-l from-dark/90 via-dark/40 to-transparent"></div>
+      <div class="absolute inset-0 flex items-center justify-end p-8 md:p-12 reveal">
+        <div class="text-right">
+          <p class="text-gold text-[10px] uppercase tracking-[0.3em] mb-2">{lang === 'es' ? 'Maquillaje Nupcial' : 'Maquillatge Nupcial'}</p>
+          <h3 class="font-heading text-2xl md:text-3xl font-bold text-cream text-editorial">
+            {lang === 'es' ? 'Tu Día Perfecto' : 'El Teu Dia Perfecte'}
+          </h3>
+          <a href="#booking" class="btn-luxe text-xs py-2 px-5 mt-4 inline-block">
+            {lang === 'es' ? 'Reservar' : 'Reservar'}
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

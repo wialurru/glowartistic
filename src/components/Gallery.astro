@@ -1,0 +1,156 @@
+---
+import { t, type Lang } from '../i18n';
+
+interface Props {
+  lang?: Lang;
+}
+
+const { lang = 'es' } = Astro.props;
+const i = t(lang);
+
+const galleryItems = [
+  { src: '/nupcial/00008-3677341081.png', alt: 'Maquillaje nupcial elegante', category: 'Nupcial' },
+  { src: '/15-anos/c89098f5-7d91-461b-88aa-c9447cc48fdd.png', alt: 'Maquillaje 15 años', category: 'XV años' },
+  { src: '/nupcial/00009-676801557.png', alt: 'Novia radiante', category: 'Nupcial' },
+  { src: '/cejas/00000-159372684.png', alt: 'Diseño de cejas', category: 'Cejas' },
+  { src: '/cejas/00001-1606958211.png', alt: 'Microblading natural', category: 'Cejas' },
+  { src: '/nupcial/00013-1272117352.png', alt: 'Look nupcial completo', category: 'Nupcial' },
+  { src: '/15-anos/00012-2090732468.png', alt: 'Maquillaje XV años', category: 'XV años' },
+  { src: '/cejas/00002-425347646.png', alt: 'Diseño de cejas perfecto', category: 'Cejas' },
+  { src: '/cejas/00003-3593308040.png', alt: 'Cejas naturales', category: 'Cejas' },
+  { src: '/nupcial/00000-2486766725.png', alt: 'Maquillaje nupcial', category: 'Nupcial' },
+  { src: '/cejas/00005-296983325.png', alt: 'Cejas definidas', category: 'Cejas' },
+  { src: '/cejas/00004-2334105315.png', alt: 'Microblading profesional', category: 'Cejas' },
+  { src: '/cejas/00007-1719951145.png', alt: 'Diseño de cejas artístico', category: 'Cejas' },
+];
+---
+
+<!-- GALLERY: Editorial magazine layout -->
+<section id="gallery" class="relative bg-dark">
+  <!-- Header -->
+  <div class="py-16 md:py-20 text-center px-6 reveal">
+    <p class="text-gold text-[10px] uppercase tracking-[0.4em] mb-4 font-semibold">{i.gallery.sectionTag}</p>
+    <h2 class="font-heading text-4xl md:text-6xl font-bold text-cream text-editorial mb-4">
+      {i.gallery.title}
+    </h2>
+    <p class="text-cream/40 max-w-lg mx-auto font-light text-sm md:text-base">
+      {i.gallery.subtitle}
+    </p>
+  </div>
+
+  <!-- Editorial bento grid -->
+  <div class="grid gap-1">
+    <!-- Row 1: Big left + tall right portrait -->
+    <div class="grid grid-cols-1 md:grid-cols-5 gap-1">
+      <div class="md:col-span-3 bento-panel gallery-item relative aspect-square md:aspect-auto md:min-h-[500px] cursor-pointer" data-src={galleryItems[0].src}>
+        <img src={galleryItems[0].src} alt={galleryItems[0].alt} class="absolute inset-0 w-full h-full object-cover warm-tint" loading="lazy" />
+        <div class="luxe-overlay-bottom absolute inset-0 opacity-0 group-hover:opacity-100 md:opacity-100"></div>
+        <div class="absolute bottom-0 left-0 p-6 md:p-10">
+          <p class="text-gold text-[10px] uppercase tracking-[0.3em] mb-1">{galleryItems[0].category}</p>
+          <h3 class="font-heading text-xl md:text-2xl text-cream text-editorial">{galleryItems[0].alt}</h3>
+        </div>
+      </div>
+      <div class="md:col-span-2 bento-panel gallery-item relative aspect-[3/4] md:aspect-auto md:min-h-[500px] cursor-pointer" data-src={galleryItems[1].src}>
+        <img src={galleryItems[1].src} alt={galleryItems[1].alt} class="absolute inset-0 w-full h-full object-cover object-top warm-tint" loading="lazy" />
+        <div class="luxe-overlay-bottom absolute inset-0"></div>
+        <div class="absolute bottom-0 left-0 p-6 md:p-10">
+          <p class="text-gold text-[10px] uppercase tracking-[0.3em] mb-1">{galleryItems[1].category}</p>
+          <h3 class="font-heading text-xl md:text-2xl text-cream text-editorial">{galleryItems[1].alt}</h3>
+        </div>
+      </div>
+    </div>
+
+    <!-- Row 2: Three equal panels -->
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-1">
+      {galleryItems.slice(2, 5).map((item) => (
+        <div class="bento-panel gallery-item relative aspect-[4/3] cursor-pointer" data-src={item.src}>
+          <img src={item.src} alt={item.alt} class="absolute inset-0 w-full h-full object-cover warm-tint" loading="lazy" />
+          <div class="absolute inset-0 bg-dark/20 hover:bg-dark/50 transition-colors duration-500"></div>
+          <div class="absolute bottom-0 left-0 p-4 md:p-6">
+            <p class="text-gold text-[9px] uppercase tracking-[0.3em]">{item.category}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+
+    <!-- Row 3: Wide left + two stacked right -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-1">
+      <div class="bento-panel gallery-item relative aspect-[5/4] md:aspect-auto md:min-h-[400px] cursor-pointer" data-src={galleryItems[5].src}>
+        <img src={galleryItems[5].src} alt={galleryItems[5].alt} class="absolute inset-0 w-full h-full object-cover warm-tint" loading="lazy" />
+        <div class="luxe-overlay absolute inset-0"></div>
+        <div class="absolute bottom-0 left-0 p-6 md:p-10">
+          <p class="text-gold text-[10px] uppercase tracking-[0.3em] mb-1">{galleryItems[5].category}</p>
+          <h3 class="font-heading text-xl md:text-2xl text-cream text-editorial">{galleryItems[5].alt}</h3>
+        </div>
+      </div>
+      <div class="grid grid-cols-2 gap-1">
+        {galleryItems.slice(6, 10).map((item) => (
+          <div class="bento-panel gallery-item relative aspect-[3/2] cursor-pointer" data-src={item.src}>
+            <img src={item.src} alt={item.alt} class="absolute inset-0 w-full h-full object-cover warm-tint" loading="lazy" />
+            <div class="absolute inset-0 bg-dark/20 hover:bg-dark/50 transition-colors duration-500"></div>
+          </div>
+        ))}
+      </div>
+    </div>
+
+    <!-- Row 4: Full width panoramic strip with text overlay -->
+    <div class="bento-panel gallery-item relative h-32 md:h-44 cursor-pointer" data-src={galleryItems[10].src}>
+      <img src={galleryItems[10].src} alt={galleryItems[10].alt} class="absolute inset-0 w-full h-full object-cover warm-tint" loading="lazy" />
+      <div class="absolute inset-0 bg-dark/30"></div>
+      <div class="absolute inset-0 flex items-center justify-center">
+        <p class="font-heading text-3xl md:text-5xl text-cream text-editorial gold-shimmer tracking-wide">
+          {lang === 'es' ? 'Tu belleza, nuestro arte' : 'La teva bellesa, el nostre art'}
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox-overlay">
+    <button id="lightbox-close" class="absolute top-6 right-6 text-cream/60 hover:text-gold transition-colors z-10" aria-label="Cerrar">
+      <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+    <div class="max-w-5xl max-h-[90vh] mx-4">
+      <img id="lightbox-img" src="" alt="" class="max-w-full max-h-[90vh] object-contain" />
+    </div>
+  </div>
+</section>
+
+<script>
+  const lightbox = document.getElementById('lightbox')!;
+  const lightboxClose = document.getElementById('lightbox-close')!;
+
+  const lightboxImg = document.getElementById('lightbox-img') as HTMLImageElement;
+
+  document.querySelectorAll('.gallery-item').forEach((item) => {
+    item.addEventListener('click', () => {
+      const src = (item as HTMLElement).dataset.src || '';
+      const alt = item.querySelector('img')?.alt || '';
+      lightboxImg.src = src;
+      lightboxImg.alt = alt;
+      lightbox.classList.add('active');
+      document.body.classList.add('overflow-hidden');
+    });
+  });
+
+  lightboxClose.addEventListener('click', () => {
+    lightbox.classList.remove('active');
+    document.body.classList.remove('overflow-hidden');
+  });
+
+  lightbox.addEventListener('click', (e) => {
+    if (e.target === lightbox) {
+      lightbox.classList.remove('active');
+      document.body.classList.remove('overflow-hidden');
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      lightbox.classList.remove('active');
+      document.body.classList.remove('overflow-hidden');
+    }
+  });
+</script>

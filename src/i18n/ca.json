@@ -1,0 +1,168 @@
+{
+  "lang": "ca",
+  "dir": "ltr",
+  "nav": {
+    "home": "Inici",
+    "about": "Sobre mi",
+    "services": "Serveis",
+    "gallery": "Galeria",
+    "reviews": "Opinions",
+    "booking": "Reservar cita",
+    "contact": "Contacte",
+    "langSwitch": "ES"
+  },
+  "hero": {
+    "title": "GLOW ARTISTRY",
+    "subtitle": "Maquillatge artístic professional",
+    "description": "Servei a domicili a Olot i tota La Garrotxa. Casaments, batejos, 18 anys, quinze anys i esdeveniments especials.",
+    "cta": "Reserva la teva cita",
+    "ctaSecondary": "Veure portfolio"
+  },
+  "about": {
+    "sectionTag": "Sobre mi",
+    "title": "La teva bellesa, el meu art",
+    "description": "Amb anys d'experiència en maquillatge artístic professional, m'especialitzo a realçar la teva bellesa natural per als moments més importants de la teva vida. Cada rostre és un llenç únic, i cada esdeveniment mereix un look perfecte.",
+    "description2": "Em desplaço al teu domicili a Olot i tota la comarca de La Garrotxa, perquè gaudeixis d'una experiència còmoda i personalitzada sense sortir de casa.",
+    "values": [
+      { "title": "Experiència", "text": "Anys perfeccionant tècniques artístiques" },
+      { "title": "A domicili", "text": "Servei a tota La Garrotxa" },
+      { "title": "Personalitzat", "text": "Cada look adaptat a tu" }
+    ]
+  },
+  "behindTheScenes": {
+    "sectionTag": "Darrere del glamour",
+    "title": "On tot comença",
+    "quote": "Cada pinzellada explica una història. Abans de cada esdeveniment, abans de cada núvia, abans de cada mirada... hi ha hores davant del mirall, perfeccionant, somiant, creant.",
+    "line1": "La passió no s'aprèn — es sent.",
+    "line2": "Cada look que creo neix aquí, en la intimitat del meu estudi, on la música sona i els colors prenen vida.",
+    "line3": "Artista per vocació"
+  },
+  "services": {
+    "sectionTag": "Serveis",
+    "title": "El que ofereixo",
+    "subtitle": "Serveis professionals de maquillatge i estètica adaptats a cada ocasió",
+    "items": [
+      {
+        "name": "Maquillatge nupcial",
+        "description": "El teu dia perfecte mereix un maquillatge impecable. Inclou prova prèvia i retoc.",
+        "icon": "💍"
+      },
+      {
+        "name": "Maquillatge per a batejos",
+        "description": "Llueix radiant en un dia tan especial. Maquillatge elegant i natural.",
+        "icon": "👶"
+      },
+      {
+        "name": "XV anys",
+        "description": "Maquillatge de somni per a quinze anys. Brilla a la teva gran celebració.",
+        "icon": "🎀"
+      },
+      {
+        "name": "18 anys",
+        "description": "Celebra la teva majoria d'edat amb un look enlluernador. Maquillatge perfecte per a la teva gran festa.",
+        "icon": "🎂"
+      },
+      {
+        "name": "Esdeveniments socials",
+        "description": "Festes, gales, reunions... Sempre perfecta per a cada ocasió.",
+        "icon": "✨"
+      },
+      {
+        "name": "Disseny de celles",
+        "description": "Celles perfectes que emmarquen la teva mirada. Disseny personalitzat.",
+        "icon": "🖌️"
+      },
+      {
+        "name": "Microblading",
+        "description": "Celles semipermanents pèl a pèl. Resultat natural i durador.",
+        "icon": "✏️"
+      },
+      {
+        "name": "Extensions de pestanyes",
+        "description": "Mirada impactant amb extensions professionals una a una.",
+        "icon": "👁️"
+      },
+      {
+        "name": "Sessions fotogràfiques",
+        "description": "Maquillatge editorial i artístic per a fotografia professional.",
+        "icon": "📸"
+      }
+    ],
+    "cta": "Consultar preu"
+  },
+  "gallery": {
+    "sectionTag": "Portfolio",
+    "title": "El meu treball",
+    "subtitle": "Cada rostre explica una història única"
+  },
+  "reviews": {
+    "sectionTag": "Opinions",
+    "title": "El que diuen les meves clientes",
+    "subtitle": "La satisfacció de les meves clientes és el meu major orgull",
+    "items": [
+      {
+        "name": "María García",
+        "event": "Casament",
+        "text": "Treball increïble. Em vaig sentir la núvia més guapa del món. Professional, puntual i amb un gust exquisit.",
+        "rating": 5
+      },
+      {
+        "name": "Laura Puig",
+        "event": "XV anys",
+        "text": "La meva filla va quedar espectacular. El maquillatge va durar tota la nit i les fotos van quedar precioses.",
+        "rating": 5
+      },
+      {
+        "name": "Anna Roca",
+        "event": "Microblading",
+        "text": "Les meves celles mai havien lluït tan bé. El resultat és súper natural. Totalment recomanable!",
+        "rating": 5
+      },
+      {
+        "name": "Cristina Ferrer",
+        "event": "Esdeveniment social",
+        "text": "Sempre recorro a ella per als meus esdeveniments importants. És una artista de veritat.",
+        "rating": 5
+      }
+    ]
+  },
+  "booking": {
+    "sectionTag": "Reserves",
+    "title": "Agenda la teva cita",
+    "subtitle": "Selecciona el servei i la data que millor et convingui. Em desplaço al teu domicili.",
+    "cta": "Reservar ara"
+  },
+  "social": {
+    "sectionTag": "Segueix-me",
+    "title": "Vols veure més?",
+    "subtitle": "Segueix-me a les xarxes socials per veure les últimes tendències i treballs",
+    "instagram": "Instagram",
+    "tiktok": "TikTok"
+  },
+  "contact": {
+    "sectionTag": "Contacte",
+    "title": "Tens alguna pregunta?",
+    "subtitle": "Sóc aquí per ajudar-te. Escriu-me i et respono el més aviat possible.",
+    "form": {
+      "name": "El teu nom",
+      "email": "El teu email",
+      "phone": "El teu telèfon",
+      "service": "Servei d'interès",
+      "selectService": "Selecciona un servei",
+      "message": "El teu missatge",
+      "submit": "Enviar missatge",
+      "success": "Missatge enviat! Et contactaré aviat."
+    },
+    "info": {
+      "phone": "+34 600 000 000",
+      "email": "hola@glowartistry.es",
+      "area": "Olot i tota La Garrotxa"
+    }
+  },
+  "footer": {
+    "rights": "Tots els drets reservats.",
+    "privacy": "Política de privacitat",
+    "legal": "Avís legal",
+    "cookies": "Cookies"
+  }
+}

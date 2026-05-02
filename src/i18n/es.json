@@ -1,0 +1,168 @@
+{
+  "lang": "es",
+  "dir": "ltr",
+  "nav": {
+    "home": "Inicio",
+    "about": "Sobre mí",
+    "services": "Servicios",
+    "gallery": "Galería",
+    "reviews": "Opiniones",
+    "booking": "Reservar cita",
+    "contact": "Contacto",
+    "langSwitch": "CA"
+  },
+  "hero": {
+    "title": "GLOW ARTISTRY",
+    "subtitle": "Maquillaje artístico profesional",
+    "description": "Servicio a domicilio en Olot y toda La Garrotxa. Bodas, bautizos, 18 años, quinceañeras y eventos especiales.",
+    "cta": "Reserva tu cita",
+    "ctaSecondary": "Ver portfolio"
+  },
+  "about": {
+    "sectionTag": "Sobre mí",
+    "title": "Tu belleza, mi arte",
+    "description": "Con años de experiencia en maquillaje artístico profesional, me especializo en realzar tu belleza natural para los momentos más importantes de tu vida. Cada rostro es un lienzo único, y cada evento merece un look perfecto.",
+    "description2": "Me desplazo a tu domicilio en Olot y toda la comarca de La Garrotxa, para que disfrutes de una experiencia cómoda y personalizada sin salir de casa.",
+    "values": [
+      { "title": "Experiencia", "text": "Años perfeccionando técnicas artísticas" },
+      { "title": "A domicilio", "text": "Servicio en toda La Garrotxa" },
+      { "title": "Personalizado", "text": "Cada look adaptado a ti" }
+    ]
+  },
+  "behindTheScenes": {
+    "sectionTag": "Detrás del glamour",
+    "title": "Donde todo comienza",
+    "quote": "Cada pincelada cuenta una historia. Antes de cada evento, antes de cada novia, antes de cada mirada... hay horas frente al espejo, perfeccionando, soñando, creando.",
+    "line1": "La pasión no se aprende — se siente.",
+    "line2": "Cada look que creo nace aquí, en la intimidad de mi estudio, donde la música suena y los colores cobran vida.",
+    "line3": "Artista por vocación"
+  },
+  "services": {
+    "sectionTag": "Servicios",
+    "title": "Lo que ofrezco",
+    "subtitle": "Servicios profesionales de maquillaje y estética adaptados a cada ocasión",
+    "items": [
+      {
+        "name": "Maquillaje nupcial",
+        "description": "Tu día perfecto merece un maquillaje impecable. Incluye prueba previa y retoque.",
+        "icon": "💍"
+      },
+      {
+        "name": "Maquillaje para bautizos",
+        "description": "Luce radiante en un día tan especial. Maquillaje elegante y natural.",
+        "icon": "👶"
+      },
+      {
+        "name": "XV años",
+        "description": "Maquillaje de ensueño para quinceañeras. Brilla en tu gran celebración.",
+        "icon": "🎀"
+      },
+      {
+        "name": "18 años",
+        "description": "Celebra tu mayoría de edad con un look deslumbrante. Maquillaje perfecto para tu gran fiesta.",
+        "icon": "🎂"
+      },
+      {
+        "name": "Eventos sociales",
+        "description": "Fiestas, galas, reuniones... Siempre perfecta para cada ocasión.",
+        "icon": "✨"
+      },
+      {
+        "name": "Diseño de cejas",
+        "description": "Cejas perfectas que enmarcan tu mirada. Diseño personalizado.",
+        "icon": "🖌️"
+      },
+      {
+        "name": "Microblading",
+        "description": "Cejas semipermanentes pelo a pelo. Resultado natural y duradero.",
+        "icon": "✏️"
+      },
+      {
+        "name": "Extensiones de pestañas",
+        "description": "Mirada impactante con extensiones profesionales una a una.",
+        "icon": "👁️"
+      },
+      {
+        "name": "Sesiones fotográficas",
+        "description": "Maquillaje editorial y artístico para fotografía profesional.",
+        "icon": "📸"
+      }
+    ],
+    "cta": "Consultar precio"
+  },
+  "gallery": {
+    "sectionTag": "Portfolio",
+    "title": "Mi trabajo",
+    "subtitle": "Cada rostro cuenta una historia única"
+  },
+  "reviews": {
+    "sectionTag": "Opiniones",
+    "title": "Lo que dicen mis clientas",
+    "subtitle": "La satisfacción de mis clientas es mi mayor orgullo",
+    "items": [
+      {
+        "name": "María García",
+        "event": "Boda",
+        "text": "Increíble trabajo. Me sentí la novia más guapa del mundo. Profesional, puntual y con un gusto exquisito.",
+        "rating": 5
+      },
+      {
+        "name": "Laura Puig",
+        "event": "XV años",
+        "text": "Mi hija quedó espectacular. El maquillaje duró toda la noche y las fotos quedaron preciosas.",
+        "rating": 5
+      },
+      {
+        "name": "Anna Roca",
+        "event": "Microblading",
+        "text": "Mis cejas nunca habían lucido tan bien. El resultado es súper natural. ¡Totalmente recomendable!",
+        "rating": 5
+      },
+      {
+        "name": "Cristina Ferrer",
+        "event": "Evento social",
+        "text": "Siempre recurro a ella para mis eventos importantes. Es una artista de verdad.",
+        "rating": 5
+      }
+    ]
+  },
+  "booking": {
+    "sectionTag": "Reservas",
+    "title": "Agenda tu cita",
+    "subtitle": "Selecciona el servicio y la fecha que mejor te convenga. Me desplazo a tu domicilio.",
+    "cta": "Reservar ahora"
+  },
+  "social": {
+    "sectionTag": "Sígueme",
+    "title": "¿Quieres ver más?",
+    "subtitle": "Sígueme en redes sociales para ver las últimas tendencias y trabajos",
+    "instagram": "Instagram",
+    "tiktok": "TikTok"
+  },
+  "contact": {
+    "sectionTag": "Contacto",
+    "title": "¿Tienes alguna pregunta?",
+    "subtitle": "Estoy aquí para ayudarte. Escríbeme y te respondo lo antes posible.",
+    "form": {
+      "name": "Tu nombre",
+      "email": "Tu email",
+      "phone": "Tu teléfono",
+      "service": "Servicio de interés",
+      "selectService": "Selecciona un servicio",
+      "message": "Tu mensaje",
+      "submit": "Enviar mensaje",
+      "success": "¡Mensaje enviado! Te contactaré pronto."
+    },
+    "info": {
+      "phone": "+34 600 000 000",
+      "email": "hola@glowartistry.es",
+      "area": "Olot y toda La Garrotxa"
+    }
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados.",
+    "privacy": "Política de privacidad",
+    "legal": "Aviso legal",
+    "cookies": "Cookies"
+  }
+}
